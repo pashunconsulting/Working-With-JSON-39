@@ -1,0 +1,23 @@
+{
+  "2004": {
+    "country": "USA",
+    "gold": 36,
+    "silver": 39,
+    "bronze": 27,
+    "total": 102
+  },
+  "2008": {
+    "country": "China",
+    "gold": 48,
+    "silver": 22,
+    "bronze": 30,
+    "total": 100
+  },
+  "2012": {
+    "country": "USA",
+    "gold": 46,
+    "silver": 28,
+    "bronze": 29,
+    "total": 103
+  }
+}
